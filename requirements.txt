@@ -1,0 +1,6 @@
+streamlit>=1.40
+faster-whisper
+anthropic
+pandas
+edge-tts
+azure-cognitiveservices-speech

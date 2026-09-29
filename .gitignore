@@ -1,0 +1,19 @@
+# ข้อมูลส่วนตัว: เสียงที่อัด, ฐานข้อมูลผลฝึก, เสียง TTS (แอปสร้างใหม่ได้เอง)
+data/
+
+# API keys — ห้ามขึ้น git เด็ดขาด
+.env
+.env.*
+.streamlit/secrets.toml
+
+# ไฟล์ที่ Python สร้างขึ้นเอง
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ไฟล์ของ editor / ระบบ
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
